@@ -1,0 +1,48 @@
+.root {
+    -fx-background-color: #f4f6f8;
+    -fx-font-family: "Arial";
+}
+
+.animation-pane {
+    -fx-background-color: linear-gradient(to bottom right, #ffffff, #eaf0f5);
+    -fx-border-color: #d7e0e8;
+    -fx-border-width: 1;
+}
+
+.circle {
+    -fx-fill: #ff7043;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.28), 12, 0.25, 2, 3);
+}
+
+.controls {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d7e0e8;
+    -fx-border-width: 1 0 0 0;
+}
+
+.button {
+    -fx-font-size: 14px;
+    -fx-text-fill: white;
+    -fx-background-color: #4caf50;
+    -fx-background-radius: 6;
+    -fx-padding: 10 16 10 16;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #388e3c;
+}
+
+.button:pressed {
+    -fx-background-color: #2e7d32;
+}
+
+.button:disabled {
+    -fx-opacity: 0.55;
+}
+
+.status-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #263238;
+    -fx-padding: 0 0 0 8;
+}
